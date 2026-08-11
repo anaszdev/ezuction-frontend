@@ -1,3 +1,5 @@
+> 💡 **Note:** This is the **Frontend** repository. To view and search the **Backend** code, click [here](https://github.com/anaszdev/ezuction-api).
+
 # Ezuction Frontend
 
 > A real-time auction web application built with React, Vite, TypeScript, and Socket.IO — designed for fast auction discovery, secure participation, live bidding, seller monitoring, wallet workflows, and role-aware user experiences.
